@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+**/node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+.next/
+**/.next/
+dist/
+build/
+target/
+**/target/
+artifacts/
+cache/
+typechain-types/
+**/typechain-types/
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test outputs
+coverage/
+.nyc_output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.pem
+*.key
+keypairs/*.json
+*-result.json
+*-deployment.json
+*-mapping.json
+
+# PDFs (if not needed)
+*.pdf
+
+api-server/tsconfig.tsbuildinfo
